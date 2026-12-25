@@ -1,0 +1,5 @@
+Student Management System
+
+Student Name:Prakruthi M
+USN:26UG4GWCS0093
+Department:CSE
